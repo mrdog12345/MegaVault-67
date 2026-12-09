@@ -6,3 +6,4 @@ https://webblox.sillyprootsoda.com/player/
 https://cat-nitro.bestspark687090.workers.dev/
 https://wasm.rip/files/rocketleague/index.html
 https://wasm.rip/files/Azahar/index.html
+https://r-roms.github.io/Populars/pokemon
