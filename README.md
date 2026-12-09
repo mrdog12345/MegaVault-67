@@ -5,3 +5,4 @@ https://nostaligafun.pages.dev/player/
 https://webblox.sillyprootsoda.com/player/
 https://cat-nitro.bestspark687090.workers.dev/
 https://wasm.rip/files/rocketleague/index.html
+https://wasm.rip/files/Azahar/index.html
