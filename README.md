@@ -8,3 +8,4 @@ https://wasm.rip/files/rocketleague/index.html
 https://wasm.rip/files/Azahar/index.html
 https://r-roms.github.io/Populars/pokemon
 https://sites.google.com/view/player-nation/links/112-new-websites?authuser=0
+https://school.comit.com.ar/
